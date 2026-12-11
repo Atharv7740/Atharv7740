@@ -1,15 +1,22 @@
-### Atharv Tripathi
+<img src="assets/header.svg" width="100%" alt="Atharv Tripathi, Software Engineer. Animation: a request reaches a server that fails, then succeeds on another server.">
 
-Software engineer at [KwikMedi](https://www.kwikmedi.in), a healthtech marketplace in Gurugram.
-I work on the backend that orders and payments run on: the medicine order lifecycle,
-pharmacy allocation, Razorpay payments and wallets, and the AWS infrastructure behind them.
+I mostly work on backend and cloud, and build frontend when it's needed.
 
-**Selected work**
+### Experience
 
-- [**SpotifyCares**](https://github.com/Atharv7740/SpotifyCares): LLM support agent that classifies tweets, drafts RAG-grounded replies and decides when to escalate. 0.79 intent accuracy against 0.48 for a BM25 baseline, on a hand-labelled golden set.
-- [**Vistream**](https://github.com/Atharv7740/Vistream): subscription video streaming with idempotent Razorpay webhooks and private S3 storage served through pre-signed URLs.
-- [**TransportPro**](https://github.com/Atharv7740/Inventory-management-system): operations dashboard for a transport business, covering trip profitability and truck inventory.
+- **KwikMedi** (current): orders, payments and AWS for an online medicine marketplace
+- **Connect Astro:** bookings, payments and video sessions
+- **CollegeXConnect:** event bookings, payments and refunds
+- **Infosys Springboard:** APIs and user permissions for a notes app
 
-**Stack:** Python, Flask, TypeScript, Node.js, React, Next.js, MySQL, PostgreSQL, MongoDB, Redis, AWS (ECS Fargate, RDS, S3, SQS, CloudFront), Terraform, Docker
+### Tools
 
-**Contact:** [work.atharvtripathi@gmail.com](mailto:work.atharvtripathi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/atharvxdev/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharv7740/Atharv7740/main/assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Python, Java, TypeScript, JavaScript, FastAPI, Flask, Node.js, Express, React, Next.js, MySQL, Postgres, MongoDB, Redis, Docker, AWS, Terraform, CI/CD, Firebase, Razorpay" width="100%"></picture>
+
+### Contact
+
+<p>
+  <a href="https://atharvtripathi.me"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharv7740/Atharv7740/main/assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/atharvxdev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharv7740/Atharv7740/main/assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:work.atharvtripathi@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharv7740/Atharv7740/main/assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email"></picture></a>
+</p>
